@@ -1,0 +1,115 @@
+Sprout License 1.0
+Review Draft 2
+
+Copyright (c) 2026 Plain Grid Authors
+
+1. Scope
+
+The Work is the material expressly offered under this version of the
+license. It may include software, configuration files, documentation,
+educational materials, designs, other creative works, datasets and
+databases. Each person or organization offering material under this
+license is a Contributor. The material it offers is its Contribution.
+
+Including other material in the same repository or distribution does not
+bring it under this license. Separate licenses continue to apply to the
+material they cover.
+
+2. Permissions
+
+Each Contributor grants everyone a worldwide, nonexclusive, royalty-free
+license under the copyrights and database rights it can license in its
+Contribution. You may use, copy, extract, reuse, modify, combine, publish,
+display, perform, distribute, sublicense and sell all or part of the
+Contribution, in any form and for any purpose, including commercial use.
+You may keep changes private. You need not publish source code.
+
+Each Contributor also grants everyone a worldwide, nonexclusive,
+royalty-free patent license to make, have made, use, offer for sale, sell,
+import and otherwise transfer the Work. This grant covers only patent
+claims the Contributor can license that are necessarily infringed by its
+Contribution alone or in combination with the Work as it stood when
+contributed. Later additions do not expand that grant.
+
+Each recipient receives these permissions directly from each Contributor
+for the duration of the rights involved. They are irrevocable, subject to
+sections 3 and 4. You may distribute modified versions under this license
+or apply other terms to your changes or a larger work. Neither those terms
+nor a sublicense may restrict recipients' rights under this license or
+remove section 3 for the material covered here.
+
+3. Credit when sharing
+
+When first offering its Contribution, a Contributor may designate one
+public URL identifying its project of origin. Put the label
+"Project home:" and the URL on a separate line alongside that Contribution's
+copyright notices. A link elsewhere makes no such designation.
+
+If you distribute the Work or a substantial part of it, with or without
+changes, give each recipient all of the following with the copy.
+
+  a. The license title, version, any draft label and sections 1 to 5.
+  b. The copyright notices for the material distributed.
+  c. Each designated Project home line for that material, unchanged.
+
+This applies to source, compiled and other forms, including copies in
+larger works. Use any human-readable format that identifies which material
+each notice covers. One accompanying credits file or accompanying
+documentation is sufficient. You may generate it from metadata. You may
+group identical notices and include identical terms once if their coverage
+remains clear. A link to the terms alone is insufficient.
+
+You need not add an address where none was supplied. Keep distinct
+upstream addresses with their respective material. You may add a separate
+address for your work or a separate warning that an address has moved or
+is unsafe.
+
+Only the label and URL constitute a Project home line. The URL is for
+identification only. Additional text, advertisements, payment requests and
+content or terms at the address impose no conditions under this license.
+
+Plain text is enough. You need not visit, verify, maintain or activate a
+URL, display credits on screen, show a badge or mark changed files.
+
+4. Correcting omissions
+
+If you miss a requirement of section 3, you have 30 days from receipt of
+the first written notice identifying that omission to correct it. A repeat
+notice about the same omission does not restart the period.
+
+Correct ongoing distributions or stop them until corrected. For earlier
+recipients, take reasonable steps to provide the complete corrected
+notices, including the terms, through existing means of contact.
+
+For recipients you cannot reasonably identify or reach directly, make the
+correction available alongside the affected release or through an existing
+correction channel accessible to them. Identify the release to which it
+applies. If neither route is reasonably available, no further step is
+required for those recipients. Any later distribution must comply with
+section 3.
+
+Correction requires no tracking of downloads, collection or retention of
+recipient data, recall of copies, new service or new release.
+
+Your permissions continue during the 30 days and without interruption if
+you correct the omission in time. Otherwise, your permissions for the
+affected Work are suspended at the end of that period, except as needed to
+correct omissions. They resume automatically once you correct all
+omissions for that Work whose deadlines have passed.
+
+Another distributor's failure to comply does not affect your permissions.
+You remain responsible for your own compliance.
+
+5. Limits and warranty
+
+This license grants no trademark, privacy or publicity rights. It does not
+supply consent to process personal information. It leaves rights you
+already have under law unaffected. Anyone may copy and share this license
+form unchanged, filling in the copyright notices and adding or omitting
+the optional Project home line for their own material.
+
+To the fullest extent permitted by law, Contributors provide their
+Contributions as is, without any express or implied warranty, including
+warranties of merchantability, fitness for a particular purpose or
+noninfringement. To the same extent, Contributors are not liable for any
+claims or damages arising from the Work or its use.

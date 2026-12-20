@@ -1,0 +1,62 @@
+name: "Sprout 1.0 Review Draft 2"
+description: "Report an ambiguity, test a distribution example or suggest a change to Review Draft 2."
+title: "[Sprout 1.0 Review Draft 2] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing Sprout License 1.0, Review Draft 2.
+        You can review the examples without adopting the draft.
+        Use fictional or public details. Keep private code, credentials,
+        personal data and confidential legal advice out of the issue.
+  - type: dropdown
+    id: section
+    attributes:
+      label: "Which part did you review?"
+      options:
+        - "1. Scope"
+        - "2. Permissions"
+        - "3. Credit when sharing"
+        - "4. Correcting omissions"
+        - "5. Limits and warranty"
+        - "Examples, metadata or PDF"
+        - "The case for a new license"
+        - "Another issue or multiple sections"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "What did you try?"
+      description: "Give a concrete example. Mention the kind of release and whether an upstream author supplied a project address."
+      placeholder: "An anonymous download omitted the upstream address. We still have a public errata page."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "What happened?"
+      description: "Explain what the words led you to do, what you expected and any unclear step. A successful test is useful too."
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: "If a notice was missing, how could it be corrected?"
+      description: "Describe available channels, deadlines and effects on later recipients. Do not identify actual recipients."
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Could an existing license do the same job?"
+      description: "If you compared alternatives, name the license and describe any missed credits or extra steps. For Apache 2.0, consider a project address in NOTICE."
+    validations:
+      required: false
+  - type: textarea
+    id: change
+    attributes:
+      label: "What would you change?"
+      description: "Suggest wording or explain why you would keep the current text. Include any new burden your suggestion might create."
+    validations:
+      required: false
