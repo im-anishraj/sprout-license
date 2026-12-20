@@ -1,16 +1,34 @@
 # Sprout License 1.0 · Review Draft 2
 
-**For discussion and independent legal review.** Sprout proposes a simple
-way for someone unpacking a release to find the projects behind it. If an
-author designates a project address, the address stays with the relevant
-copyright notices in copies of the work or a substantial part of it.
-A distributor can put everything in one offline credits file.
+**Public review is open.** Sprout is a proposed permissive license. If an
+author designates a project address, distributors of the work or a substantial
+part keep it with the relevant copyright notices. A single offline credits
+file can carry the notices and the full license terms.
+
+[**Start here**](https://github.com/im-anishraj/sprout-license/issues/1) ·
+[**Report a finding**](https://github.com/im-anishraj/sprout-license/issues/new?template=license-review.yml) ·
+[**Join Discussions**](https://github.com/im-anishraj/sprout-license/discussions) ·
+[**Download Review Draft 2**](https://github.com/im-anishraj/sprout-license/releases/tag/v1.0-review.2)
 
 [Read the proposed license](Sprout-1.0-review-2.txt) ·
 [Open the fillable PDF](Sprout-review-2.pdf) ·
 [See the changes](CHANGES.md) ·
 [Review the examples](REVIEW.md) ·
 [Compare licenses](COMPARISON.md)
+
+## Where to give feedback
+
+| If you work with… | Question for the discussion |
+| --- | --- |
+| Software packages | [Would Apache NOTICE or a simpler convention already solve this problem?](https://github.com/im-anishraj/sprout-license/discussions/2) |
+| Licensing or compliance | [What should happen when a domain changes hands or users cannot be reached?](https://github.com/im-anishraj/sprout-license/discussions/3) |
+| Code, documentation, lessons or data | [Can you tell which terms cover each part of a mixed repository?](https://github.com/im-anishraj/sprout-license/discussions/4) |
+
+For a specific wording problem, [open a review issue](https://github.com/im-anishraj/sprout-license/issues/new?template=license-review.yml).
+Describe the clause, what happened and how you would change it. You can
+also [comment on the welcome issue](https://github.com/im-anishraj/sprout-license/issues/1).
+Please use public or fictional examples. Keep private code, personal details
+and confidential legal advice out of these conversations.
 
 ## Try a five-minute review
 
@@ -57,17 +75,11 @@ never be opened. The review package does not apply the proposal to an
 existing project. It intentionally has no active root LICENSE. Keep a
 project's current license in place during review.
 
-## Feedback and stewardship
+## Stewardship
 
-Use the [review checklist](REVIEW.md) or the fillable worksheet at the
-end of the PDF. Report the clause, a concrete case, the result and a
-suggested change. Keep sensitive details out of public feedback.
-
-To prepare a GitHub review repository, extract the ZIP and place the
-**contents** of its top-level folder in the repository root, including
-`.github`. With Issues enabled, check the [review form](.github/ISSUE_TEMPLATE/license-review.yml)
-on the default branch using the [GitHub issue form guide](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms).
-The form has been checked locally only.
+The [tagged review package](https://github.com/im-anishraj/sprout-license/tree/v1.0-review.2)
+preserves the exact text, examples and PDF under review. The default branch
+also includes links to the live feedback threads.
 
 The founder considers community feedback and has final authority over new
 versions. Preserve previous texts and record changes. A new version does
