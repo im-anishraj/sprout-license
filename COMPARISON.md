@@ -2,12 +2,37 @@
 
 Sprout License 1.0 · Review Draft 2 · Research note
 
-**The closest practical alternative is Apache 2.0 with an attribution entry
-in NOTICE.** A package can already carry a project URL that way. Sprout would
-give that address a named place in the license notices, allow ordinary text
-credits and omit a duty to mark each modified file. It also describes how to correct
-missing notices without requiring download tracking. Reviewers still need
-to show whether these features solve an unmet need.
+**Sprout pairs a project address with a way to correct missing credits.**
+A contributor can designate one project address for a contribution. When
+a distributor ships the work or a substantial part, the address travels
+with the applicable notices. If a credit is missing, section 4 describes
+how to fix it even when earlier downloads were anonymous.
+
+## Which difference matters to your project?
+
+- **If a copyright and permission notice is enough**, [MIT](https://opensource.org/license/mit)
+  keeps the written obligations short. Sprout adds a duty to preserve
+  designated addresses and a process to follow if notices go missing.
+- **If your releases already use an Apache NOTICE file**, try the
+  [same attribution under both approaches](examples/04-comparison/README.md).
+  [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) can already keep
+  an address with relevant attribution in distributed derivatives. It also
+  requires marking modified files and terminates its patent grant for the
+  work in specified litigation. Sprout has neither provision.
+- **If you ship offline bundles or offer anonymous downloads**, test whether
+  Sprout’s explicit steps make it easier to repair missing notices. Compare
+  the result with the [Blue Oak Model License](https://blueoakcouncil.org/license/1.0.0),
+  which already has a 30-day remedy after written notice.
+
+**The work involved can grow with the number of distinct addresses.**
+Identical notices can be grouped, but distributors still have to match
+each notice to its material. An old URL might stop working or change hands.
+The draft permits a separate warning and inactive text while requiring
+preservation of the designated line. It does not guarantee a working link.
+
+The [full proposal](Sprout-1.0-review-2.txt) is under review. These are
+questions to test before adoption. Keep your current license in place
+while evaluating the examples.
 
 ## Same example under different terms
 
